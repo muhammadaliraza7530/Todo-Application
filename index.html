@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+</head>
+<body>
+
+  <header class="page-header">
+    <h1>My Daily Tasks</h1>
+    <p>Plan your day and keep track of every task in one place.</p>
+  </header>
+
+  <main class="container">
+
+    <section class="add-task-section">
+      <h2>Add a New Task</h2>
+
+      <form class="task-form">
+        <div class="form-group task-title-group">
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" name="task-title"
+                 placeholder="e.g. Complete HTML exercise">
+        </div>
+
+        <div class="form-group">
+          <label for="due-date">Due Date</label>
+          <input type="date" id="due-date" name="due-date">
+        </div>
+
+        <div class="form-group">
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+
+        <button type="submit" class="add-btn">Add Task</button>
+      </form>
+    </section>
+
+    <section class="task-list-section">
+      <h2>My Tasks</h2>
+
+      <div class="filter-buttons">
+        <button type="button" class="filter-btn active">All</button>
+        <button type="button" class="filter-btn">Active</button>
+        <button type="button" class="filter-btn">Completed</button>
+      </div>
+
+      <ul class="task-list">
+        <li class="task-item">
+          <input type="checkbox" id="task-1">
+          <label class="task-name" for="task-1">Complete Todo Application exercise</label>
+          <span class="priority high">High</span>
+          <span class="due-date">02 Jan 2027</span>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+
+        <li class="task-item">
+          <input type="checkbox" id="task-2">
+          <label class="task-name" for="task-2">Practice JavaScript basics</label>
+          <span class="priority medium">Medium</span>
+          <span class="due-date">03 Jan 2027</span>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+
+        <li class="task-item completed">
+          <input type="checkbox" id="task-3" checked>
+          <label class="task-name" for="task-3">Watch HTML semantic elements lecture</label>
+          <span class="priority low">Low</span>
+          <span class="due-date">31 Dec 2026</span>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+
+        <li class="task-item">
+          <input type="checkbox" id="task-4">
+          <label class="task-name" for="task-4">Push project to GitHub</label>
+          <span class="priority high">High</span>
+          <span class="due-date">02 Jan 2027</span>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+
+        <li class="task-item completed">
+          <input type="checkbox" id="task-5" checked>
+          <label class="task-name" for="task-5">Revise CSS Flexbox notes</label>
+          <span class="priority medium">Medium</span>
+          <span class="due-date">30 Dec 2026</span>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="page-footer">
+    <p>My Daily Tasks &mdash; DigiSkills 3.0, Full Stack Development with MERN</p>
+  </footer>
+
+</body>
+</html>
